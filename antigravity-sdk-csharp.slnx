@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Antigravity.Sdk.Examples/Antigravity.Sdk.Examples.csproj" />
+  <Project Path="Antigravity.Sdk.Tests/Antigravity.Sdk.Tests.csproj" />
+  <Project Path="Antigravity.Sdk/Antigravity.Sdk.csproj" />
+</Solution>
